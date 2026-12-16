@@ -1,5 +1,5 @@
 scope: product
-name: OAP Application
+name: OAP Web Application
 repos: [oap-web-frontend, oap-web-backend]
 milestones:
   - version: v0.1.0
