@@ -6,7 +6,7 @@ model called. It is a build, not source: the Angular application it comes from i
 branch `Nicolas` of this repository. To change it, change the application there, build it, and
 copy the output here.
 
-It was served from the corporate site (`pis-corporate-site`, folder `public/oap-<key>/`) until
+It was served from the corporate site (`pis-site`, then named `pis-corporate-site`, folder `public/oap-<key>/`) until
 2026-12-15. The only change made when it moved here is `<base href="./">` in `index.html`, so that
 it runs under any path. Routing is by hash (`#/…`).
 
